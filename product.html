@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Lumina - Modern Luxury Fashion Store" />
+    <meta name="keywords" content="fashion,ecommerce,luxury,clothing" />
+    <meta name="author" content="Lumina" />
+    <title>LUMINA | Modern Luxury Fashion</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/variables.css" />
+
+    <link rel="stylesheet" href="./css/base.css" />
+
+    <link rel="stylesheet" href="./css/layout.css" />
+
+    <link rel="stylesheet" href="./css/components.css" />
+
+    <link rel="stylesheet" href="./css/product.css" />
+
+    <!-- FONTAWESOME -->
+    <script
+      src="https://kit.fontawesome.com/a46c5dcfeb.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="nav">
+          <!-- Logo -->
+          <a href="#" class="logo">LUMINA</a>
+          <!-- Desktop Navigation -->
+          <nav class="desktop-nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-actions">
+            <button class="icon-btn" aria-label="Search">
+              <span class="material-symbols-outlined">search</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Wishlist">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Cart">
+              <span class="material-symbols-outlined">shopping_bag</span>
+              <span class="cart-count">0</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Profile">
+              <span class="material-symbols-outlined">person</span>
+            </button>
+
+            <button id="menuBtn" class="menu-btn" aria-label="Open Menu">
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </div>
+
+          <!-- Mobile Navigation -->
+          <nav class="mobile-nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <div class="path">
+      <div class="container">
+        <nav class="breadcrumbs">Home › Accessories › Lumina Chronos Elite</nav>
+      </div>
+    </div>
+
+    <main class="pdp-container container">
+      <!-- Left Part -->
+      <div class="gallery">
+        <div class="main-img">
+          <div class="badges">
+            <span class="badge brown">NEW ARRIVAL</span>
+            <span class="badge green">ECO TITANIUM</span>
+          </div>
+
+          <img
+            src="./assets/images/hero-bg.png"
+            alt="product Image"
+            id="mainimg"
+          />
+          <button class="view-360">⟳ View 360°</button>
+        </div>
+
+        <div class="thumbnails">
+          <img src="./assets/images/hero-bg.png" alt="" class="thumb active" />
+          <img src="./assets/images/hero-bg.png" alt="" class="thumb" />
+          <img src="./assets/images/hero-bg.png" alt="" class="thumb" />
+        </div>
+      </div>
+
+      <div class="product-info">
+        <div class="meta-row">
+          <span class="collection">HERITAGE COLLECTION</span>
+          <span class="rating"
+            ><span class="star">★</span> 4.9 (128 reviews)</span
+          >
+        </div>
+
+        <h1>Lumina Chronos Elite</h1>
+        <p class="desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente
+          error rem esse ab necessitatibus, earum illum ducimus soluta neque
+          eaque molestiae accusamus beatae sed quisquam inventore. Aliquid
+          perspiciatis nulla dolores!
+        </p>
+
+        <div class="price-row">
+          <span class="price-current">$1,450.00</span>
+          <span class="price-original">$1,890.00</span>
+          <span class="discount-badge">25% OFF</span>
+        </div>
+
+        <div class="stock">
+          <p><span class="dot"></span> Limited stock available (8 left)</p>
+        </div>
+
+        <div class="option-grp">
+          <label>
+            Color: <strong id="colorLabel">Midnight Titanium</strong></label
+          >
+          <div class="swatches">
+            <button
+              class="swatch active"
+              style="background: #1e2a3a"
+              data-color="Midnight Titanium"
+            ></button>
+            <button
+              class="swatch"
+              style="background: #c7cdd6"
+              data-color="Silver"
+            ></button>
+            <button
+              class="swatch"
+              style="background: #e0a98a"
+              data-color="Rose Gold"
+            ></button>
+          </div>
+        </div>
+
+        <div class="option-grp">
+          <div class="flex-between">
+            <label>Strap Size: <strong id="sizeLabel">42mm</strong></label>
+            <a href="#" class="size-guide-link">Size Guide</a>
+          </div>
+          <div class="size-buttons">
+            <button data-size="40mm">40mm</button>
+            <button class="active" data-size="42mm">42mm</button>
+            <button data-size="44mm">44mm</button>
+          </div>
+        </div>
+
+        <div class="purchase-row">
+          <div class="qty-stepper">
+            <button id="decrease">-</button>
+            <input type="number" id="qty" value="1" min="1" />
+            <button id="increase">+</button>
+          </div>
+          <button class="btn-add">
+            <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+          </button>
+        </div>
+        <button class="btn-buy">Buy It Now</button>
+
+        <div class="secondary-actions">
+          <button>♡ Add to Wishlist</button>
+          <button>⇄ Compare Product</button>
+        </div>
+
+        <div class="trust-badges">
+          <div>
+            <i class="fa-regular fa-truck"></i> Free Shipping<br /><small
+              >On orders over $500</small
+            >
+          </div>
+          <div>
+            <i class="fa-solid fa-shield"></i> 2 Year Warranty<br /><small
+              >Total protection</small
+            >
+          </div>
+        </div>
+      </div>
+    </main>
+    <section class="tabs-section container">
+      <div class="tabs">
+        <button class="tab active" data-tab="desc">Description</button>
+        <button class="tab" data-tab="specs">Specifications</button>
+        <button class="tab" data-tab="shipping">Shipping & Returns</button>
+        <button class="tab" data-tab="reviews">Reviews (128)</button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="panel active" id="desc">
+          <div>
+            <h2>Engineered for Excellence</h2>
+            <p>
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab
+              dolorem quis adipisci pariatur nobis. Iste magni labore incidunt
+              quisquam, distinctio voluptate deserunt dicta aspernatur ex
+              perferendis fugit culpa harum sed assumenda vitae magnam dolore
+              dignissimos voluptates consectetur at ipsum eveniet esse. Est
+              sunt, sint corporis molestias adipisci aut maiores soluta totam ex
+              aperiam necessitatibus pariatur sit voluptas quisquam officiis
+              doloremque.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <i class="fa-regular fa-circle-check"></i> Anti-reflective
+                Sapphire glass coating
+              </li>
+              <li>
+                <i class="fa-regular fa-circle-check"></i> 10 ATM Water
+                Resistance (100m)
+              </li>
+              <li>
+                <i class="fa-regular fa-circle-check"></i> Quick-release
+                architectural strap system
+              </li>
+            </ul>
+          </div>
+          <img src="./assets/images/hero-bg.png" alt="Watch movement detail" />
+        </div>
+        <div class="panel" id="specs"></div>
+        <div class="panel" id="shipping"></div>
+        <div class="panel" id="reviews"></div>
+      </div>
+    </section>
+    <section class="related-products container">
+      <div class="section-header">
+        <h2>Customers Also Bought</h2>
+        <div class="carousel-arrows">
+          <button id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+          <button id="nextBtn">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel-track" id="track">
+        <div class="product-card">
+          <div class="card-img">
+            <img
+              src="./assets/images/hero-bg.png"
+              alt="Minimalist Cardholder"
+            />
+          </div>
+          <span class="category">Leather Goods</span>
+          <h3>Minimalist Cardholder</h3>
+          <p class="price">$85.00</p>
+        </div>
+
+        <div class="product-card">
+          <div class="card-img">
+            <img
+              src="./assets/images/hero-bg.png"
+              alt="Minimalist Cardholder"
+            />
+          </div>
+          <span class="category">Leather Goods</span>
+          <h3>Minimalist Cardholder</h3>
+          <p class="price">$85.00</p>
+        </div>
+
+        <div class="product-card">
+          <div class="card-img">
+            <img
+              src="./assets/images/test.jpg"
+              alt="Minimalist Cardholder"
+            />
+          </div>
+          <span class="category">Leather Goods</span>
+          <h3>Minimalist Cardholder</h3>
+          <p class="price">$85.00</p>
+        </div>
+
+        <div class="product-card">
+          <div class="card-img">
+            <img
+              src="./assets/images/hero-bg.png"
+              alt="Minimalist Cardholder"
+            />
+          </div>
+          <span class="category">Leather Goods</span>
+          <h3>Minimalist Cardholder</h3>
+          <p class="price">$85.00</p>
+        </div>
+
+        <div class="product-card">
+          <div class="card-img">
+            <img
+              src="./assets/images/hero-bg.png"
+              alt="Minimalist Cardholder"
+            />
+          </div>
+          <span class="category">Leather Goods</span>
+          <h3>Minimalist Cardholder</h3>
+          <p class="price">$85.00</p>
+        </div>
+        <div class="product-card">
+          <div class="card-img">
+            <img
+              src="./assets/images/hero-bg.png"
+              alt="Minimalist Cardholder"
+            />
+          </div>
+          <span class="category">Leather Goods</span>
+          <h3>Minimalist Cardholder</h3>
+          <p class="price">$85.00</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>LUMINA</h3>
+            <p>
+              Defining modern luxury since 2024. Curating the world's most
+              exceptional pieces for the discerning few.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <a href="#">New Arrivals</a>
+            <a href="#">Bestsellers</a>
+            <a href="#">Menswear</a>
+            <a href="#">Womenswear</a>
+            <a href="#">Accessories</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">Our Story</a>
+            <a href="#">Sustainability</a>
+            <a href="#">Store Finder</a>
+            <a href="#">Careers</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping & Returns</a>
+            <a href="#">Size Guide</a>
+            <a href="#">FAQ</a>
+            <a href="#">Track Order</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 LUMINA. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/product.js"></script>
+  </body>
+</html>

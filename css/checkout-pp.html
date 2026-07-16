@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMINA | Secure Checkout</title>
+<link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+<header class="checkout-header">
+  <div class="header-inner">
+    <div class="brand-group">
+      <span class="logo">LUMINA</span>
+      <span class="divider"></span>
+      <span class="secure-label">SECURE CHECKOUT</span>
+    </div>
+    <div class="header-right">
+      <span class="ssl-badge">🔒 SSL Encryption</span>
+      <a href="#" class="cancel-link">Cancel</a>
+    </div>
+  </div>
+</header>
+
+<main class="checkout-container">
+
+  <section class="checkout-form-col">
+
+    <!-- Stepper -->
+    <div class="stepper" id="stepper">
+      <div class="step active" data-step="1">
+        <div class="step-circle">1</div>
+        <span class="step-label">Shipping</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step upcoming" data-step="2">
+        <div class="step-circle">2</div>
+        <span class="step-label">Delivery</span>
+      </div>
+      <div class="step-line"></div>
+      <div class="step upcoming" data-step="3">
+        <div class="step-circle">3</div>
+        <span class="step-label">Payment</span>
+      </div>
+    </div>
+
+    <!-- Shipping Form -->
+    <div class="shipping-form">
+      <div class="form-header">
+        <h2>Shipping Address</h2>
+        <a href="#" class="login-link">Log in for faster checkout</a>
+      </div>
+
+      <form id="shippingForm" novalidate>
+        <div class="form-row two-col">
+          <div class="field">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="Alexander" autocomplete="given-name" autofocus>
+          </div>
+          <div class="field">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Voss" autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="address1">Address Line 1</label>
+          <input type="text" id="address1" placeholder="742 Evergreen Terrace" autocomplete="address-line1">
+        </div>
+
+        <div class="field">
+          <label for="address2">Apartment, suite, etc. (optional)</label>
+          <input type="text" id="address2" placeholder="Apt 4B" autocomplete="address-line2">
+        </div>
+
+        <div class="form-row three-col">
+          <div class="field">
+            <label for="city">City</label>
+            <input type="text" id="city" placeholder="Springfield" autocomplete="address-level2">
+          </div>
+          <div class="field">
+            <label for="state">State</label>
+            <select id="state" autocomplete="address-level1">
+              <option value="NY">NY</option>
+              <option value="CA">CA</option>
+              <option value="TX">TX</option>
+              <option value="FL">FL</option>
+              <option value="IL">IL</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="zip">ZIP Code</label>
+            <input type="text" id="zip" placeholder="10001" autocomplete="postal-code" inputmode="numeric">
+          </div>
+        </div>
+
+        <button type="submit" class="btn-continue">Continue to Delivery</button>
+      </form>
+    </div>
+
+  </section>
+
+  <aside class="order-summary-col">
+    <div class="order-summary-card">
+      <h2>Order Summary</h2>
+
+      <div class="summary-items">
+        <div class="summary-item">
+          <img src="https://images.unsplash.com/photo-1544923246-77307dd654cb?w=200" alt="Charcoal Wool Overcoat" class="item-thumb">
+          <div class="item-details">
+            <h4>Charcoal Wool Overcoat</h4>
+            <p class="item-meta">Size: 50 | Color: Anthracite</p>
+            <p class="item-meta">Qty: 1</p>
+          </div>
+          <span class="item-price">$850.00</span>
+        </div>
+
+        <div class="summary-item">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=200" alt="Leather Weekender Bag" class="item-thumb">
+          <div class="item-details">
+            <h4>Leather Weekender Bag</h4>
+            <p class="item-meta">Material: Full Grain</p>
+            <p class="item-meta">Qty: 1</p>
+          </div>
+          <span class="item-price">$570.00</span>
+        </div>
+      </div>
+
+      <div class="summary-totals">
+        <div class="total-row">
+          <span>Subtotal</span><span>$1,420.00</span>
+        </div>
+        <div class="total-row">
+          <span>Shipping</span><span class="free">Free</span>
+        </div>
+        <div class="total-row">
+          <span>Estimated Tax</span><span>$0.00</span>
+        </div>
+      </div>
+
+      <div class="grand-total">
+        <span>Total</span><span id="grandTotal">$1,420.00</span>
+      </div>
+
+      <div class="promo-row">
+        <input type="text" placeholder="Promo code" id="promoInput">
+        <button id="applyPromo">Apply</button>
+      </div>
+      <p class="promo-message" id="promoMessage"></p>
+    </div>
+
+    <div class="trust-icons">
+      <span title="Secure Payment">🛡</span>
+      <span title="Free Shipping">🚚</span>
+      <span title="Quality Guarantee">🏅</span>
+    </div>
+  </aside>
+
+</main>
+
+<footer class="checkout-footer">
+  <span>© 2024 LUMINA Luxury. Secure checkout powered by Stripe.</span>
+  <div class="footer-links">
+    <a href="#">Shipping Policy</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Contact Support</a>
+  </div>
+</footer>
+
+<script src="checkout.js"></script>
+</body>
+</html>

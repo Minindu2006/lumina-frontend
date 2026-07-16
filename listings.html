@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Lumina - Modern Luxury Fashion Store" />
+    <meta name="keywords" content="fashion,ecommerce,luxury,clothing" />
+    <meta name="author" content="Lumina" />
+    <title>LUMINA | Modern Luxury Fashion</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/variables.css" />
+
+    <link rel="stylesheet" href="./css/base.css" />
+
+    <link rel="stylesheet" href="./css/layout.css" />
+
+    <link rel="stylesheet" href="./css/components.css" />
+
+    <link rel="stylesheet" href="./css/listings.css" />
+
+    <!-- FONTAWESOME -->
+    <script
+      src="https://kit.fontawesome.com/a46c5dcfeb.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="nav">
+          <!-- Logo -->
+          <a href="#" class="logo">LUMINA</a>
+          <!-- Desktop Navigation -->
+          <nav class="desktop-nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-actions">
+            <button class="icon-btn" aria-label="Search">
+              <span class="material-symbols-outlined">search</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Wishlist">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Cart">
+              <span class="material-symbols-outlined">shopping_bag</span>
+              <span class="cart-count">0</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Profile">
+              <span class="material-symbols-outlined">person</span>
+            </button>
+
+            <button id="menuBtn" class="menu-btn" aria-label="Open Menu">
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </div>
+
+          <!-- Mobile Navigation -->
+          <nav class="mobile-nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="plp-container container" id="plpContainer">
+      <button id="filterToggle" class="filter-toggle-btn">
+        <i class="fa-solid fa-bars"></i>FILTERS
+      </button>
+      <aside class="filters-sidebar" id="filtersSidebar">
+        <div class="filters-header">
+          <h2>Filters</h2>
+          <button class="close-btn" id="closeFilters">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="filter-group">
+          <h3>Category</h3>
+          <label class="checkbox-row">
+            <span><input type="checkbox" /> Dresses</span>
+            <span class="count">124</span>
+          </label>
+          <label class="checkbox-row">
+            <span><input type="checkbox" checked /> Outerwear</span>
+            <span class="count">86</span>
+          </label>
+          <label class="checkbox-row">
+            <span><input type="checkbox" /> Knitwear</span>
+            <span class="count">52</span>
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Price Range</h3>
+          <input
+            type="range"
+            min="0"
+            max="1000"
+            value="1000"
+            class="price-slider"
+            id="priceSlider"
+          />
+          <div class="price-labels">
+            <span>$0</span>
+            <span id="priceMax">$1000</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Color</h3>
+          <div class="color-swatches">
+            <button
+              class="color-dot active"
+              style="background: #111827"
+              data-color="black"
+              aria-label="Black"
+            ></button>
+            <button
+              class="color-dot"
+              style="background: #c7cdd6"
+              data-color="gray"
+              aria-label="Gray"
+            ></button>
+            <button
+              class="color-dot"
+              style="background: #1d4ed8"
+              data-color="blue"
+              aria-label="Blue"
+            ></button>
+            <button
+              class="color-dot"
+              style="background: #fff"
+              data-color="white"
+              aria-label="White"
+            ></button>
+            <button
+              class="color-dot"
+              style="background: #b45309"
+              data-color="brown"
+              aria-label="Brown"
+            ></button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Size</h3>
+          <div class="size-grid">
+            <button class="size-chip">XS</button>
+            <button class="size-chip active">S</button>
+            <button class="size-chip">M</button>
+            <button class="size-chip">L</button>
+            <button class="size-chip">XL</button>
+          </div>
+        </div>
+
+        <div class="filter-group no-border">
+          <h3>Rating</h3>
+          <label class="checkbox-row rating-row">
+            <span class="stars">★★★★<span class="dim">☆</span></span>
+            <span class="muted">&amp; Up</span>
+          </label>
+        </div>
+      </aside>
+
+      <div class="overlay" id="filterOverlay"></div>
+
+      <section class="product-listing">
+        <div class="listing-header">
+          <div>
+            <h1>Newest Arrivals</h1>
+            <p class="result-count">Showing 1-12 of 124 products</p>
+          </div>
+          <div class="header-controls">
+            <div class="view-toggle">
+              <button
+                class="view-btn active"
+                data-view="grid"
+                aria-label="Grid view"
+              >
+                ▦
+              </button>
+              <button class="view-btn" data-view="list" aria-label="List view">
+                ☰
+              </button>
+            </div>
+            <div class="sort-dropdown">
+              <button id="sortBtn">
+                Sort by: <strong>Featured</strong> <span class="chev">▾</span>
+              </button>
+              <ul class="sort-menu" id="sortMenu">
+                <li data-value="featured">Featured</li>
+                <li data-value="price-asc">Price: Low to High</li>
+                <li data-value="price-desc">Price: High to Low</li>
+                <li data-value="newest">Newest</li>
+                <li data-value="rating">Top Rated</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- <article class="product-card">
+            <div class="card-img">
+              <img
+                src="./assets/images/hero-bg.png"
+                alt="testing"
+              />
+            </div>
+            <span class="category">Outerwear</span>
+            <h3>Architectural Trench Coat</h3>
+            <p class="price">$450.00</p>
+          </article>
+
+          <article class="product-card">
+            <div class="card-img">
+              <img
+                src="./assets/images/hero-bg.png"
+                alt="testing"
+              />
+            </div>
+            <span class="category">Knitwear</span>
+            <h3>Pure Wool Turtleneck</h3>
+            <p class="price">
+              $220.00 <span class="price-original">$310.00</span>
+            </p>
+          </article>
+
+          <article class="product-card">
+            <div class="card-img">
+              <img
+                src="./assets/images/hero-bg.png"
+                alt="testing"
+              />
+            </div>
+            <span class="category">Footwear</span>
+            <h3>Lumina Flux Sneakers</h3>
+            <p class="price">$185.00</p>
+          </article>
+
+          <article class="product-card">
+            <div class="card-img">
+              <img
+                src="./assets/images/hero-bg.png"
+                alt="testing"
+              />
+            </div>
+            <span class="category">Suits</span>
+            <h3>Slim Fit Charcoal Blazer</h3>
+            <p class="price">$580.00</p>
+          </article>
+
+          <article class="product-card">
+            <div class="card-img">
+              <img
+                src="./assets/images/hero-bg.png"
+                alt="testing"
+              />
+            </div>
+            <span class="category">Accessories</span>
+            <h3>Marquis Leather Tote</h3>
+            <p class="price">$1,200.00</p>
+          </article> -->
+        </div>
+
+        <nav class="pagination" id="pagination">
+          <button class="page-btn nav-btn" aria-label="Previous">
+            <i class="fa-solid fa-caret-left"></i>
+          </button>
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <span class="page-dots">…</span>
+          <button class="page-btn">10</button>
+          <button class="page-btn nav-btn" aria-label="Next">
+            <i class="fa-solid fa-caret-right"></i>
+          </button>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>LUMINA</h3>
+            <p>
+              Defining modern luxury since 2024. Curating the world's most
+              exceptional pieces for the discerning few.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <a href="#">New Arrivals</a>
+            <a href="#">Bestsellers</a>
+            <a href="#">Menswear</a>
+            <a href="#">Womenswear</a>
+            <a href="#">Accessories</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">Our Story</a>
+            <a href="#">Sustainability</a>
+            <a href="#">Store Finder</a>
+            <a href="#">Careers</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping & Returns</a>
+            <a href="#">Size Guide</a>
+            <a href="#">FAQ</a>
+            <a href="#">Track Order</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 LUMINA. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    
+    <script src="./js/main.js"></script>
+    <script src="./js/data/products.js"></script>
+    <script src="./js/listing.js"></script>
+  </body>
+</html>

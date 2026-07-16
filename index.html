@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Lumina - Modern Luxury Fashion Store" />
+    <meta name="keywords" content="fashion,ecommerce,luxury,clothing" />
+    <meta name="author" content="Lumina" />
+    <title>LUMINA | Modern Luxury Fashion</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/variables.css" />
+
+    <link rel="stylesheet" href="./css/base.css" />
+
+    <link rel="stylesheet" href="./css/layout.css" />
+
+    <link rel="stylesheet" href="./css/components.css" />
+
+    <link rel="stylesheet" href="./css/home.css" />
+
+    <!-- FONTAWESOME -->
+    <script
+      src="https://kit.fontawesome.com/a46c5dcfeb.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="nav">
+          <!-- Logo -->
+          <a href="#" class="logo">LUMINA</a>
+          <!-- Desktop Navigation -->
+          <nav class="desktop-nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-actions">
+            <button class="icon-btn" aria-label="Search">
+              <span class="material-symbols-outlined">search</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Wishlist">
+              <span class="material-symbols-outlined">favorite</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Cart">
+              <span class="material-symbols-outlined">shopping_bag</span>
+              <span class="cart-count">0</span>
+            </button>
+
+            <button class="icon-btn" aria-label="Profile">
+              <span class="material-symbols-outlined">person</span>
+            </button>
+
+            <button id="menuBtn" class="menu-btn" aria-label="Open Menu">
+              <span class="material-symbols-outlined">menu</span>
+            </button>
+          </div>
+
+          <!-- Mobile Navigation -->
+          <nav class="mobile-nav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+      <section class="hero">
+        <!-- Background and overlay -->
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <!-- Content -->
+        <div class="container hero-container">
+          <div class="hero-content">
+            <span class="hero-badge">NEW SEASON 2026</span>
+
+            <h1>
+              Discover Luxury <br />
+              Fashion
+            </h1>
+
+            <p>
+              Explore premium collections carefully curated for modern
+              lifestyles. Experience elegance, comfort, and timeless design
+            </p>
+
+            <div class="hero-buttons">
+              <a href="" class="btn btn-primary"> Shop Now </a>
+              <a href="" class="btn btn-outline"> Explore Collections </a>
+            </div>
+
+            <div class="hero-search">
+              <input type="text" placeholder="Search Products" />
+              <button>Search</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Stats -->
+      <section class="hero-stats">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat">
+              <h2>25K+</h2>
+              <p>Happy Customers</p>
+            </div>
+            <div class="stat">
+              <h2>500</h2>
+              <p>Luxury Products</p>
+            </div>
+            <div class="stat">
+              <h2>120+</h2>
+              <p>Global Brands</p>
+            </div>
+            <div class="stat">
+              <h2>24/7</h2>
+              <p>Customer Support</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Categories -->
+      <section class="featured-categories">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>Curated Categories</h2>
+              <p>Refined selections for lifestyle</p>
+            </div>
+
+            <a href="#" class="view-all">View All</a>
+          </div>
+
+          <div class="category-grid">
+            <article class="category-card large">
+              <img src="./assets/images/hero-bg.png" alt="Leather Collection" />
+              <div class="category-overlay">
+                <h3>Leather Collection</h3>
+                <p>Handicrafted Premium Pieces</p>
+              </div>
+            </article>
+
+            <div class="category-column">
+              <article class="category-card">
+                <img src="./assets/images/hero-bg.png" alt="Essentials" />
+                <div class="category-overlay">
+                  <h3>Essentials</h3>
+                </div>
+              </article>
+
+              <article class="category-card">
+                <img src="./assets/images/hero-bg.png" alt="Accessories" />
+                <div class="category-overlay">
+                  <h3>Accessories</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Marquee -->
+      <section class="brand-marquee">
+        <div class="marquee">
+          <div class="marquee-content">
+            <span>VOGUE</span>
+            <span>BAZAAR</span>
+            <span>FORBES</span>
+            <span>L'OFFICIEL</span>
+            <span>MONOCLE</span>
+            <span>VOGUE</span>
+            <span>BAZAAR</span>
+            <span>FORBES</span>
+            <span>L'OFFICIEL</span>
+            <span>MONOCLE</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trending Products -->
+      <section class="products">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>Trending Products</h2>
+              <p>What's capturing the world's attention</p>
+            </div>
+          </div>
+
+          <div class="product-grid">
+            <article class="prod-card">
+              <div class="prod-image">
+                <img src="./assets/images/hero-bg.png" alt="watch" />
+                <button class="wishlist-btn">🤍</button>
+              </div>
+
+              <div class="prod-info">
+                <h3>Titanium Chronograph</h3>
+                <p>Limited Edition Heritage Collection</p>
+
+                <div class="price-row">
+                  <span class="price">$1250</span>
+                  <button class="cart-btn">Add</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="prod-card">
+              <div class="prod-image">
+                <img src="./assets/images/hero-bg.png" alt="watch" />
+                <button class="wishlist-btn">🤍</button>
+              </div>
+
+              <div class="prod-info">
+                <h3>Titanium Chronograph</h3>
+                <p>Limited Edition Heritage Collection</p>
+
+                <div class="price-row">
+                  <span class="price">$1250</span>
+                  <button class="cart-btn">Add</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="prod-card">
+              <div class="prod-image">
+                <img src="./assets/images/hero-bg.png" alt="watch" />
+                <button class="wishlist-btn">🤍</button>
+              </div>
+
+              <div class="prod-info">
+                <h3>Titanium Chronograph</h3>
+                <p>Limited Edition Heritage Collection</p>
+
+                <div class="price-row">
+                  <span class="price">$1250</span>
+                  <button class="cart-btn">Add</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="prod-card">
+              <div class="prod-image">
+                <img src="./assets/images/hero-bg.png" alt="watch" />
+                <button class="wishlist-btn">🤍</button>
+              </div>
+
+              <div class="prod-info">
+                <h3>Titanium Chronograph</h3>
+                <p>Limited Edition Heritage Collection</p>
+
+                <div class="price-row">
+                  <span class="price">$1250</span>
+                  <button class="cart-btn">Add</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="flash-sale">
+        <div class="container flash-container">
+          <div class="flash-content">
+            <span class="flash-label">EXCLUSIVE OPPORTUNITY</span>
+            <h2>
+              The Midnight <br />
+              Flash Sale
+            </h2>
+            <p>
+              Access rare archive pieces at exceptional value. This collection
+              disappears when the timer reaches zero.
+            </p>
+
+            <div class="countdown">
+              <div class="time-box">
+                <span id="hours">12</span>
+                <small>Hours</small>
+              </div>
+
+              <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+              </div>
+
+              <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-primary">Access The Archive</a>
+          </div>
+
+          <div class="flash-image">
+            <img src="./assets/images/hero-bg.png" alt="Flash Sale" />
+          </div>
+        </div>
+      </section>
+
+      <section class="testemonials">
+        <div class="container testemonials-container">
+          <div class="test-content">
+            <div class="section-header test-header">
+              <div>
+                <h2>The Lumina Experience</h2>
+                <p>Reflections from our esteemed community</p>
+              </div>
+            </div>
+
+            <div class="testemonials-grid">
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">
+                  "Lumina has redefined my wardrobe. The quality of the fabrics
+                  and the attention to detail in their packaging is
+                  unparalleled."
+                </p>
+                <div class="reviwer">
+                  <img
+                    src="./assets/images/hero-bg.png"
+                    alt=""
+                    class="avatar"
+                  />
+                  <div>
+                    <p class="name">Alexander V.</p>
+                    <p class="location">New York, NY</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">
+                  "Lumina has redefined my wardrobe. The quality of the fabrics
+                  and the attention to detail in their packaging is
+                  unparalleled."
+                </p>
+                <div class="reviwer">
+                  <img
+                    src="./assets/images/hero-bg.png"
+                    alt=""
+                    class="avatar"
+                  />
+                  <div>
+                    <p class="name">Alexander V.</p>
+                    <p class="location">New York, NY</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="quote">
+                  "Lumina has redefined my wardrobe. The quality of the fabrics
+                  and the attention to detail in their packaging is
+                  unparalleled."
+                </p>
+                <div class="reviwer">
+                  <img
+                    src="./assets/images/hero-bg.png"
+                    alt=""
+                    class="avatar"
+                  />
+                  <div>
+                    <p class="name">Alexander V.</p>
+                    <p class="location">New York, NY</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="container">
+          <div class="newsletter-content">
+            <div class="header-section news-header">
+              <h2>Join the Elite</h2>
+              <p>
+                Subscribe to receive early access to new collections,
+                invitation-only events, and seasonal lookbooks.
+              </p>
+            </div>
+
+            <div class="newsletter-sub">
+              <form class="newsletter-form">
+                <input
+                  type="email"
+                  name="Email"
+                  placeholder="Your email address"
+                  required
+                />
+                <button type="submit" class="btn btn-outline">Subscribe</button>
+              </form>
+            </div>
+            <p class="disclaimer">
+              By subscribing you agree to our Privacy Policy
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <h3>LUMINA</h3>
+            <p>
+              Defining modern luxury since 2024. Curating the world's most
+              exceptional pieces for the discerning few.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <a href="#">New Arrivals</a>
+            <a href="#">Bestsellers</a>
+            <a href="#">Menswear</a>
+            <a href="#">Womenswear</a>
+            <a href="#">Accessories</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">Our Story</a>
+            <a href="#">Sustainability</a>
+            <a href="#">Store Finder</a>
+            <a href="#">Careers</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping & Returns</a>
+            <a href="#">Size Guide</a>
+            <a href="#">FAQ</a>
+            <a href="#">Track Order</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 LUMINA. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
